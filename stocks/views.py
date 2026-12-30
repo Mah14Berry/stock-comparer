@@ -8,7 +8,7 @@ def prices(request):
   # question to the API Apple daily prices
   params = {
     "function" : "TIME_SERIES_DAILY",
-    "symbol": "AAPL",
+    "symbol": request.GET.get("symbol", "AAPL"),
     "apikey": os.environ["API_KEY"],
   }
   # sends questions to Alpha Vantage and records response
