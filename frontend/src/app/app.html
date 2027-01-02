@@ -1,0 +1,6 @@
+<input #box placeholder="Ticker, e.g. MSFT" />
+<button (click)="load(box.value)">Show chart</button>
+
+<p>{{ error() }}</p>
+
+<canvas #chart></canvas>

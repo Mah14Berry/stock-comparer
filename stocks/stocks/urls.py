@@ -19,6 +19,6 @@ from django.urls import path
 from market import views
 
 urlpatterns = [
-    # path('admin/', admin.site.urls),
+    path("api/prices/", views.prices),
     path("", views.prices),
 ]
